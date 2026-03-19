@@ -1,97 +1,66 @@
 <!DOCTYPE html>
-<html>
+<html lang="lv">
 <head>
-    <title>Ko mēs iemācījāmies</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<title>Mans projekts</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-        }
-
-        /* Top Menu */
-        nav {
-            background: black;
-            padding: 15px;
-            position: sticky;
-            top: 0;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-right: 20px;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        section {
-            padding: 50px 20px;
-            text-align: center;
-        }
-
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-
-        footer {
-            background: #eee;
-            padding: 20px;
-            text-align: center;
-        }
-    </style>
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="CSS/mansStils.css">
 </head>
+
 <body>
 
-<!-- MENU (EDIT THIS PART) -->
-<nav>
-    <a href="#Word">Word</a>
-    <a href="#Izklājlapas">Izklājlapas</a>
-    <a href="#Vektorgrafiki">Vektorgrafiki</a>
-    <a href="#3D printēšana">3D printēšana</a>
-</nav>
+<div class="w3-top">
+  <div class="w3-bar w3-black">
+    <a href="#" class="w3-bar-item w3-button">Sākums</a>
+    <a href="#text" class="w3-bar-item w3-button">Teksts</a>
+    <a href="#image" class="w3-bar-item w3-button">Attēli</a>
+    <a href="#video" class="w3-bar-item w3-button">Video</a>
+    <a href="otrais.html" class="w3-bar-item w3-button">Mana tēma</a>
+  </div>
+</div>
 
-<!-- Ko mēs apguvām datorikas stundās? -->
-<section id="Word">
-    <h1>Word</h1>
-    <img src="download(1).jfif" alt="Main Image">
-    <p>Mēs apguvām visu ko par programmu Word.</p>
-</section>
+<div class="w3-content" style="margin-top:60px">
 
-<!-- Izklājlapas -->
-<section id="Izklājlapas">
-    <h2>Izklājlapas</h2>
-    <p>Mēs apguvām kā efektīvi izmantot programu Excel!.</p>
-    <img src="pfpf7.png" alt="Izkallapa">
-</section>
+<div id="text" class="w3-container">
+  <h2>Tekstapstrāde</h2>
+  <p>Es iemācījos strādāt ar Word dokumentiem.</p>
+</div>
 
-<!-- Vektorgrafiki -->
-<section id="Vektorgrafiki">
-    <h2>Vektorgrafiki</h2>
-    <p></p>
-    <p>Iemācījāmies veidot logo ar savāmm iegūtajām prasmēm</p>
-    <img src="logo.svg" alt="Logo">
-    <p>Informēt citus ar savām iegūtajām pasmēm!</p>
-    <img src="JTY.png" alt="Logo">
-</section>
+<div id="image" class="w3-container">
+  <h2>Attēlu apstrāde</h2>
+  <p>GIF animācija:</p>
+  <img src="Images/gif.gif" width="200">
 
-<!-- 3D printēšana -->
-<section id="3Dprintēšana">
-    <h2>3D printēšana</h2>
-    <p>Mēs apguvām 3D modelēšanu</p>
-    <img src="QWF.png" alt="3D printēšana">
-    <p>3D Printera izmantošanu</p>
-    <img src="2026-02-20 13_05_20.jpg" alt="3D printēšana">
-</section>
+  <p>Logo (vektorgrafika):</p>
+  <img src="Images/logo.svg" width="200">
+</div>
 
-<footer>
-    <p></p>
-</footer>
+<div class="w3-container">
+  <h2>3D modelēšana</h2>
+  <img src="Images/cube.png" width="200">
+</div>
 
+<div id="video" class="w3-container">
+  <h2>Video</h2>
+  <video width="300" controls>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div class="w3-container">
+  <h2>Excel</h2>
+  <a href="Files/aprekinis.xlsx" download>Lejupielādēt failu</a>
+</div>
+
+<div class="w3-container">
+  <h2>Citas lapas</h2>
+  <a href="forma.html">Forma</a><br>
+  <a href="dzer.html">Dzērieni</a><br>
+  <a href="dzerdaudz.html">Daudz dzērieni</a>
+</div>
+
+</div>
 </body>
 </html>
